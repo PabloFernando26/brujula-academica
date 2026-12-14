@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="es-CL">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101d2b">
+  <meta name="description" content="Organiza cursos, entregas y bloques de estudio con un plan semanal explicable.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+  <title>Brújula Académica · Tu semana, bajo control</title>
+</head>
+<body>
+  <a class="skip" href="#main">Saltar al contenido</a>
+  <div class="shell">
+    <aside class="sidebar" aria-label="Navegación principal">
+      <a class="brand" href="#resumen" aria-label="Brújula Académica, inicio">
+        <span class="brand-icon" aria-hidden="true">✦</span><span><strong>brújula</strong><small>ACADÉMICA</small></span>
+      </a>
+      <div class="sidebar-label">ESPACIO DE TRABAJO</div>
+      <nav class="nav" aria-label="Secciones">
+        <a href="#resumen" data-view="resumen"><span aria-hidden="true">◫</span> Resumen</a>
+        <a href="#horario" data-view="horario"><span aria-hidden="true">▦</span> Horario</a>
+        <a href="#entregas" data-view="entregas"><span aria-hidden="true">◇</span> Entregas</a>
+        <a href="#plan" data-view="plan"><span aria-hidden="true">✧</span> Plan de estudio</a>
+        <a href="#datos" data-view="datos"><span aria-hidden="true">☷</span> Mis datos</a>
+      </nav>
+      <div class="sidebar-bottom"><span class="privacy-dot"></span> Tu información queda en este navegador.<br><span class="small-muted">Sin cuenta · Sin seguimiento</span></div>
+    </aside>
+    <div class="workspace">
+      <header class="topbar"><div class="mobile-brand"><span class="brand-icon" aria-hidden="true">✦</span> brújula</div><div class="topbar-right"><span id="demo-badge" class="badge">Datos de ejemplo</span><span class="avatar" aria-hidden="true">BA</span></div></header>
+      <main id="main" tabindex="-1">
+        <div id="view"></div>
+      </main>
+      <footer>Brújula Académica <span aria-hidden="true">·</span> Un proyecto de Pablo González <span aria-hidden="true">·</span> Hecho para estudiar con claridad.</footer>
+    </div>
+  </div>
+  <dialog id="editor"><form id="editor-form" method="dialog"><div class="dialog-head"><div><div class="eyebrow">EDITAR ESPACIO</div><h2 id="editor-title">Nuevo</h2></div><button class="icon-button" type="button" id="close-dialog" aria-label="Cerrar">×</button></div><div id="editor-fields"></div><div class="dialog-actions"><button class="button ghost" type="button" id="cancel-dialog">Cancelar</button><button class="button primary" type="submit">Guardar cambios</button></div></form></dialog>
+  <input id="import-file" type="file" accept="application/json,.json" hidden>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="app.mjs"></script>
+</body>
+</html>
+
