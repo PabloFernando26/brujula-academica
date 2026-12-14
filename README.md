@@ -64,4 +64,3 @@ Se tomaron como referencia las [Pautas WCAG 2.2](https://www.w3.org/TR/WCAG22/) 
 ## Autor
 
 Proyecto de [Pablo González](https://github.com/PabloFernando26), estudiante de Ingeniería Informática. Construido para mostrar diseño de producto, lógica de planificación, seguridad básica de frontend y pruebas automatizadas.
-

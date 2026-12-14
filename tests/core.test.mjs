@@ -49,4 +49,3 @@ test('ICS exports classes, tasks and study blocks with CRLF and escaping', () =>
   assert.equal((ics.match(/BEGIN:VEVENT/g) || []).length, 4);
   assert.ok(ics.endsWith('END:VCALENDAR\r\n'));
 });
-

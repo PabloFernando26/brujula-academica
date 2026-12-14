@@ -14,4 +14,3 @@ Abre un reporte privado mediante **Security → Advisories → Report a vulnerab
 - Dependencias JavaScript externas: ninguna.
 
 Estas medidas no equivalen a una auditoría de seguridad. Los respaldos JSON y calendarios ICS son archivos sin cifrar; protégelos como cualquier otro documento personal.
-

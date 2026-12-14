@@ -17,4 +17,3 @@ jobs:
           node --check sw.js
       - name: Run unit tests
         run: node --test
-

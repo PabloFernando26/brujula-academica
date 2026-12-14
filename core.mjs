@@ -152,4 +152,3 @@ export function toIcs({ data, plan, startDate, horizonDays = 14 }) {
   lines.push('END:VCALENDAR');
   return lines.map(fold).join('\r\n') + '\r\n';
 }
-
